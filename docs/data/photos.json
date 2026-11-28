@@ -2466,6 +2466,15 @@
       "photographer": "Christopher Politano",
       "photographerUrl": "https://www.pexels.com/@christopher-politano-978995",
       "pageUrl": "https://www.pexels.com/photo/full-moon-in-the-evening-sky-over-the-harbor-in-olbia-italy-18660971/"
+    },
+    "GUW": {
+      "id": 29135774,
+      "base": "https://images.pexels.com/photos/29135774/pexels-photo-29135774.jpeg",
+      "avgColor": "#8EA5AD",
+      "alt": "A scenic daytime view of Atyrau city skyline with modern buildings along the Ural River in Kazakhstan.",
+      "photographer": "Aibek Skakov",
+      "photographerUrl": "https://www.pexels.com/@aibek-skakov-418917601",
+      "pageUrl": "https://www.pexels.com/photo/scenic-view-of-atyrau-city-skyline-by-the-ural-river-29135774/"
     }
   }
 }
