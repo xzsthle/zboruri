@@ -2475,6 +2475,15 @@
       "photographer": "Aibek Skakov",
       "photographerUrl": "https://www.pexels.com/@aibek-skakov-418917601",
       "pageUrl": "https://www.pexels.com/photo/scenic-view-of-atyrau-city-skyline-by-the-ural-river-29135774/"
+    },
+    "BQT": {
+      "id": 33695307,
+      "base": "https://images.pexels.com/photos/33695307/pexels-photo-33695307.jpeg",
+      "avgColor": "#6E8491",
+      "alt": "Explore the charming architecture and serene streets of Pinsk, Belarus, on a sunny summer day.",
+      "photographer": "Irina Balashova",
+      "photographerUrl": "https://www.pexels.com/@irina-a-balashova",
+      "pageUrl": "https://www.pexels.com/photo/charming-street-view-of-pinsk-in-summer-33695307/"
     }
   }
 }
