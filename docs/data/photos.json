@@ -2484,6 +2484,24 @@
       "photographer": "Irina Balashova",
       "photographerUrl": "https://www.pexels.com/@irina-a-balashova",
       "pageUrl": "https://www.pexels.com/photo/charming-street-view-of-pinsk-in-summer-33695307/"
+    },
+    "ORK": {
+      "id": 38067166,
+      "base": "https://images.pexels.com/photos/38067166/pexels-photo-38067166.jpeg",
+      "avgColor": "#A8A487",
+      "alt": "Beautiful view of Cork city with iconic churches and lush greenery, under a bright blue sky.",
+      "photographer": "Michael Fischer",
+      "photographerUrl": "https://www.pexels.com/@michael-fischer-2156849519",
+      "pageUrl": "https://www.pexels.com/photo/scenic-cityscape-of-cork-ireland-38067166/"
+    },
+    "CUN": {
+      "id": 20210505,
+      "base": "https://images.pexels.com/photos/20210505/pexels-photo-20210505.jpeg",
+      "avgColor": "#659AB9",
+      "alt": "Beautiful aerial view of Cancun's coastline with clear blue waters and luxury resorts.",
+      "photographer": "Israel Torres",
+      "photographerUrl": "https://www.pexels.com/@israwmx",
+      "pageUrl": "https://www.pexels.com/photo/foreland-with-hotels-on-sea-coast-in-cancun-20210505/"
     }
   }
 }
