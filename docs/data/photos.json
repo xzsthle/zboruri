@@ -2502,6 +2502,15 @@
       "photographer": "Israel Torres",
       "photographerUrl": "https://www.pexels.com/@israwmx",
       "pageUrl": "https://www.pexels.com/photo/foreland-with-hotels-on-sea-coast-in-cancun-20210505/"
+    },
+    "SPU": {
+      "id": 13170282,
+      "base": "https://images.pexels.com/photos/13170282/pexels-photo-13170282.jpeg",
+      "avgColor": "#91969A",
+      "alt": "Aerial panoramic view of Split, Croatia showcasing urban architecture and distant mountains.",
+      "photographer": "Aleksei Pribõlovski",
+      "photographerUrl": "https://www.pexels.com/@aleksei-pribolovski-258450633",
+      "pageUrl": "https://www.pexels.com/photo/an-aerial-shot-of-a-city-13170282/"
     }
   }
 }
