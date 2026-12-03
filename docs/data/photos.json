@@ -2511,6 +2511,24 @@
       "photographer": "Aleksei Pribõlovski",
       "photographerUrl": "https://www.pexels.com/@aleksei-pribolovski-258450633",
       "pageUrl": "https://www.pexels.com/photo/an-aerial-shot-of-a-city-13170282/"
+    },
+    "TSR": {
+      "id": 6324944,
+      "base": "https://images.pexels.com/photos/6324944/pexels-photo-6324944.jpeg",
+      "avgColor": "#818E8D",
+      "alt": "Drone shot of Timișoara's vibrant cityscape showcasing historic architecture and urban layout.",
+      "photographer": "Adrian Frentescu",
+      "photographerUrl": "https://www.pexels.com/@frentescuphotography",
+      "pageUrl": "https://www.pexels.com/photo/aerial-view-of-urban-buildings-6324944/"
+    },
+    "PDV": {
+      "id": 6804753,
+      "base": "https://images.pexels.com/photos/6804753/pexels-photo-6804753.jpeg",
+      "avgColor": "#917A6A",
+      "alt": "Beautiful sunset view of Plovdiv, Bulgaria, showcasing ancient ruins and distant mountains.",
+      "photographer": "Anton Atanasov",
+      "photographerUrl": "https://www.pexels.com/@blooddrainer",
+      "pageUrl": "https://www.pexels.com/photo/panorama-of-plovdiv-bulgaria-at-sunset-6804753/"
     }
   }
 }
