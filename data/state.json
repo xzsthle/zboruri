@@ -1,16 +1,6 @@
 {
   "version": 2,
   "destinations": {
-    "ALC": {
-      "priceEur": 58.42,
-      "since": "2026-12-04T05:43:40.494Z",
-      "alerted": false
-    },
-    "ATH": {
-      "priceEur": 56.18,
-      "since": "2026-12-04T05:43:40.494Z",
-      "alerted": false
-    },
     "BLQ": {
       "priceEur": 38.32,
       "since": "2026-09-30T08:43:15.488Z",
@@ -39,16 +29,6 @@
     "BUD": {
       "priceEur": 34.08,
       "since": "2026-09-30T08:43:15.488Z",
-      "alerted": false
-    },
-    "HAM": {
-      "priceEur": 59.77,
-      "since": "2026-12-04T05:43:40.494Z",
-      "alerted": false
-    },
-    "LCA": {
-      "priceEur": 58.42,
-      "since": "2026-12-04T05:43:40.494Z",
       "alerted": false
     },
     "BGY": {
