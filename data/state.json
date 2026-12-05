@@ -61,6 +61,11 @@
       "since": "2026-11-26T01:42:54.597Z",
       "alerted": false
     },
+    "NAP": {
+      "priceEur": 57.79,
+      "since": "2026-12-05T00:47:00.576Z",
+      "alerted": false
+    },
     "PRG": {
       "priceEur": 45.9,
       "since": "2026-11-26T01:42:54.597Z",
@@ -69,11 +74,6 @@
     "SOF": {
       "priceEur": 29.84,
       "since": "2026-09-30T08:43:15.488Z",
-      "alerted": false
-    },
-    "STR": {
-      "priceEur": 58.3,
-      "since": "2026-12-04T05:43:40.494Z",
       "alerted": false
     },
     "TRN": {

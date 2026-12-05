@@ -2529,6 +2529,15 @@
       "photographer": "Anton Atanasov",
       "photographerUrl": "https://www.pexels.com/@blooddrainer",
       "pageUrl": "https://www.pexels.com/photo/panorama-of-plovdiv-bulgaria-at-sunset-6804753/"
+    },
+    "CAG": {
+      "id": 39443117,
+      "base": "https://images.pexels.com/photos/39443117/pexels-photo-39443117.jpeg",
+      "avgColor": "#898886",
+      "alt": "A panoramic view of Cagliari, Italy, featuring historical architecture and the Mediterranean Sea.",
+      "photographer": "Lorna Pauli",
+      "photographerUrl": "https://www.pexels.com/@lorna-pauli-1320744316",
+      "pageUrl": "https://www.pexels.com/photo/cagliari-cityscape-with-historic-buildings-and-sea-view-39443117/"
     }
   }
 }
