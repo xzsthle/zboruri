@@ -2538,6 +2538,24 @@
       "photographer": "Lorna Pauli",
       "photographerUrl": "https://www.pexels.com/@lorna-pauli-1320744316",
       "pageUrl": "https://www.pexels.com/photo/cagliari-cityscape-with-historic-buildings-and-sea-view-39443117/"
+    },
+    "ALG": {
+      "id": 40856908,
+      "base": "https://images.pexels.com/photos/40856908/pexels-photo-40856908.jpeg",
+      "avgColor": "#6693B0",
+      "alt": "A scenic view of the Martyrs' Memorial and Algiers cityscape with a vibrant sky and calm sea.",
+      "photographer": "Adem",
+      "photographerUrl": "https://www.pexels.com/@adem-2163920586",
+      "pageUrl": "https://www.pexels.com/photo/iconic-martyrs-memorial-in-algiers-at-daytime-40856908/"
+    },
+    "YQB": {
+      "id": 1193808,
+      "base": "https://images.pexels.com/photos/1193808/pexels-photo-1193808.jpeg",
+      "avgColor": "#93928E",
+      "alt": "Black and white view of Montréal's iconic skyline with skyscrapers and urban landscape.",
+      "photographer": "Jack Winbow",
+      "photographerUrl": "https://www.pexels.com/@jack-winbow-460463",
+      "pageUrl": "https://www.pexels.com/photo/monochrome-photo-of-a-city-1193808/"
     }
   }
 }
