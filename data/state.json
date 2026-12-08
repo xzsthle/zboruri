@@ -41,6 +41,11 @@
       "since": "2026-09-30T08:43:15.488Z",
       "alerted": false
     },
+    "HHN": {
+      "priceEur": 57.17,
+      "since": "2026-12-08T06:02:08.250Z",
+      "alerted": false
+    },
     "LCA": {
       "priceEur": 55.9,
       "since": "2026-12-08T06:02:08.250Z",
@@ -94,11 +99,6 @@
     "WRO": {
       "priceEur": 28.84,
       "since": "2026-11-11T12:26:48.932Z",
-      "alerted": false
-    },
-    "HHN": {
-      "priceEur": 57.17,
-      "since": "2026-12-08T06:02:08.250Z",
       "alerted": false
     }
   }
