@@ -1,11 +1,6 @@
 {
   "version": 2,
   "destinations": {
-    "ALC": {
-      "priceEur": 55.9,
-      "since": "2026-12-08T06:02:08.250Z",
-      "alerted": false
-    },
     "ATH": {
       "priceEur": 53.79,
       "since": "2026-12-08T06:02:08.250Z",
@@ -41,16 +36,6 @@
       "since": "2026-09-30T08:43:15.488Z",
       "alerted": false
     },
-    "HHN": {
-      "priceEur": 57.17,
-      "since": "2026-12-08T06:02:08.250Z",
-      "alerted": false
-    },
-    "LCA": {
-      "priceEur": 55.9,
-      "since": "2026-12-08T06:02:08.250Z",
-      "alerted": false
-    },
     "BGY": {
       "priceEur": 42.97,
       "since": "2026-09-30T08:43:15.488Z",
@@ -69,11 +54,6 @@
     "SOF": {
       "priceEur": 29.84,
       "since": "2026-09-30T08:43:15.488Z",
-      "alerted": false
-    },
-    "STR": {
-      "priceEur": 56.32,
-      "since": "2026-12-08T06:02:08.250Z",
       "alerted": false
     },
     "TRN": {
