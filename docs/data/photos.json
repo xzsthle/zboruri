@@ -2556,6 +2556,24 @@
       "photographer": "Jack Winbow",
       "photographerUrl": "https://www.pexels.com/@jack-winbow-460463",
       "pageUrl": "https://www.pexels.com/photo/monochrome-photo-of-a-city-1193808/"
+    },
+    "PEE": {
+      "id": 38569531,
+      "base": "https://images.pexels.com/photos/38569531/pexels-photo-38569531.jpeg",
+      "avgColor": "#777C92",
+      "alt": "Stunning aerial view of the cityscape of Perm, Russia during winter, showcasing snow-covered urban architecture.",
+      "photographer": "Yuko Photography",
+      "photographerUrl": "https://www.pexels.com/@yukophotography",
+      "pageUrl": "https://www.pexels.com/photo/aerial-winter-view-of-perm-cityscape-in-russia-38569531/"
+    },
+    "FAE": {
+      "id": 5132694,
+      "base": "https://images.pexels.com/photos/5132694/pexels-photo-5132694.jpeg",
+      "avgColor": "#9F9A81",
+      "alt": "Aerial view of Sandoy Island in the Faroe Islands featuring a serene village landscape and coastal mountains.",
+      "photographer": "Gije Cho",
+      "photographerUrl": "https://www.pexels.com/@gije",
+      "pageUrl": "https://www.pexels.com/photo/green-mountains-and-hills-surrounding-a-flowing-river-5132694/"
     }
   }
 }
