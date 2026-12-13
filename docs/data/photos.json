@@ -2574,6 +2574,15 @@
       "photographer": "Gije Cho",
       "photographerUrl": "https://www.pexels.com/@gije",
       "pageUrl": "https://www.pexels.com/photo/green-mountains-and-hills-surrounding-a-flowing-river-5132694/"
+    },
+    "PUY": {
+      "id": 8640383,
+      "base": "https://images.pexels.com/photos/8640383/pexels-photo-8640383.jpeg",
+      "avgColor": "#979191",
+      "alt": "Aerial view of historic church tower amidst Pula, Croatia's cityscape on a sunny day.",
+      "photographer": "Volker Meyer",
+      "photographerUrl": "https://www.pexels.com/@vome",
+      "pageUrl": "https://www.pexels.com/photo/old-town-rooftops-against-blue-sky-8640383/"
     }
   }
 }
