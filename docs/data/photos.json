@@ -2583,6 +2583,24 @@
       "photographer": "Volker Meyer",
       "photographerUrl": "https://www.pexels.com/@vome",
       "pageUrl": "https://www.pexels.com/photo/old-town-rooftops-against-blue-sky-8640383/"
+    },
+    "DAD": {
+      "id": 28411758,
+      "base": "https://images.pexels.com/photos/28411758/pexels-photo-28411758.jpeg",
+      "avgColor": "#776D63",
+      "alt": "Cityscape of Da Nang featuring the iconic Han River Bridge against a sunset backdrop.",
+      "photographer": "Jeffry Surianto",
+      "photographerUrl": "https://www.pexels.com/@andromeda99",
+      "pageUrl": "https://www.pexels.com/photo/sunset-cityscape-with-han-river-bridge-28411758/"
+    },
+    "GIG": {
+      "id": 11051182,
+      "base": "https://images.pexels.com/photos/11051182/pexels-photo-11051182.jpeg",
+      "avgColor": "#728FAF",
+      "alt": "Stunning aerial view capturing Sugarloaf Mountain and Rio de Janeiro's vibrant cityscape.",
+      "photographer": "Danilo Marcelino",
+      "photographerUrl": "https://www.pexels.com/@danmds",
+      "pageUrl": "https://www.pexels.com/photo/seaside-city-architecture-11051182/"
     }
   }
 }
