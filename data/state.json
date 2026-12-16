@@ -36,11 +36,6 @@
       "since": "2026-12-10T07:28:33.971Z",
       "alerted": false
     },
-    "LCA": {
-      "priceEur": 54.08,
-      "since": "2026-12-14T21:58:39.393Z",
-      "alerted": false
-    },
     "BGY": {
       "priceEur": 42.97,
       "since": "2026-09-30T08:43:15.488Z",
@@ -86,14 +81,9 @@
       "since": "2026-11-11T12:26:48.932Z",
       "alerted": false
     },
-    "HHN": {
-      "priceEur": 55.27,
-      "since": "2026-12-14T21:58:39.393Z",
-      "alerted": false
-    },
-    "STR": {
-      "priceEur": 58.95,
-      "since": "2026-12-15T13:47:13.243Z",
+    "WAW": {
+      "priceEur": 58,
+      "since": "2026-12-16T00:55:40.222Z",
       "alerted": false
     }
   }
