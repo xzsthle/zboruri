@@ -76,11 +76,6 @@
       "since": "2026-09-30T08:43:15.488Z",
       "alerted": false
     },
-    "STR": {
-      "priceEur": 57.82,
-      "since": "2026-12-16T08:25:22.576Z",
-      "alerted": false
-    },
     "TRN": {
       "priceEur": 37.3,
       "since": "2026-10-30T11:11:11.077Z",
@@ -106,9 +101,9 @@
       "since": "2026-11-11T12:26:48.932Z",
       "alerted": false
     },
-    "WAW": {
-      "priceEur": 58,
-      "since": "2026-12-16T00:55:40.222Z",
+    "STR": {
+      "priceEur": 57.82,
+      "since": "2026-12-16T08:25:22.576Z",
       "alerted": false
     }
   }
