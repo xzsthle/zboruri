@@ -2610,6 +2610,24 @@
       "photographer": "Roman S",
       "photographerUrl": "https://www.pexels.com/@roman-s-664858161",
       "pageUrl": "https://www.pexels.com/photo/scenic-coastal-view-of-tivat-montenegro-28407768/"
+    },
+    "KWI": {
+      "id": 3414922,
+      "base": "https://images.pexels.com/photos/3414922/pexels-photo-3414922.jpeg",
+      "avgColor": "#69686A",
+      "alt": "Beautiful Kuwait City skyline reflected on calm water at sunset, showcasing modern architecture.",
+      "photographer": "Frans van Heerden",
+      "photographerUrl": "https://www.pexels.com/@frans-van-heerden-201846",
+      "pageUrl": "https://www.pexels.com/photo/city-and-sea-during-day-3414922/"
+    },
+    "LCG": {
+      "id": 37773885,
+      "base": "https://images.pexels.com/photos/37773885/pexels-photo-37773885.jpeg",
+      "avgColor": "#A4B3BA",
+      "alt": "Vibrant red boats docked beside iconic waterfront buildings in La Coruña, Spain.",
+      "photographer": "Ndumiso  Zimu",
+      "photographerUrl": "https://www.pexels.com/@ndumiso-zimu-282936158",
+      "pageUrl": "https://www.pexels.com/photo/colorful-boats-by-historic-spanish-waterfront-37773885/"
     }
   }
 }
