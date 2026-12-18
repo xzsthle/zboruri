@@ -2628,6 +2628,15 @@
       "photographer": "Ndumiso  Zimu",
       "photographerUrl": "https://www.pexels.com/@ndumiso-zimu-282936158",
       "pageUrl": "https://www.pexels.com/photo/colorful-boats-by-historic-spanish-waterfront-37773885/"
+    },
+    "BGO": {
+      "id": 40619276,
+      "base": "https://images.pexels.com/photos/40619276/pexels-photo-40619276.jpeg",
+      "avgColor": "#9D8873",
+      "alt": "Free stock photo of bergen, golden hour, norway",
+      "photographer": "Manish Jain",
+      "photographerUrl": "https://www.pexels.com/@manish-jain-1176829519",
+      "pageUrl": "https://www.pexels.com/photo/40619276/"
     }
   }
 }
