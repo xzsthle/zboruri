@@ -2637,6 +2637,15 @@
       "photographer": "Manish Jain",
       "photographerUrl": "https://www.pexels.com/@manish-jain-1176829519",
       "pageUrl": "https://www.pexels.com/photo/40619276/"
+    },
+    "BOO": {
+      "id": 17241175,
+      "base": "https://images.pexels.com/photos/17241175/pexels-photo-17241175.jpeg",
+      "avgColor": "#78818A",
+      "alt": "A vibrant view of colorful waterfront houses in Trondheim, Norway under overcast skies.",
+      "photographer": "Daniel Shipilov",
+      "photographerUrl": "https://www.pexels.com/@daniel-shipilov-68266946",
+      "pageUrl": "https://www.pexels.com/photo/colorful-houses-on-shore-in-town-in-norway-17241175/"
     }
   }
 }
