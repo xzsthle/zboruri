@@ -2646,6 +2646,15 @@
       "photographer": "Daniel Shipilov",
       "photographerUrl": "https://www.pexels.com/@daniel-shipilov-68266946",
       "pageUrl": "https://www.pexels.com/photo/colorful-houses-on-shore-in-town-in-norway-17241175/"
+    },
+    "CPT": {
+      "id": 36597753,
+      "base": "https://images.pexels.com/photos/36597753/pexels-photo-36597753.jpeg",
+      "avgColor": "#588799",
+      "alt": "Stunning landscape of Cape Town's iconic Table Mountain under a bright blue sky.",
+      "photographer": "Adrien Olichon",
+      "photographerUrl": "https://www.pexels.com/@adrien-olichon-1257089",
+      "pageUrl": "https://www.pexels.com/photo/majestic-view-of-table-mountain-from-the-highway-36597753/"
     }
   }
 }
