@@ -2655,6 +2655,15 @@
       "photographer": "Adrien Olichon",
       "photographerUrl": "https://www.pexels.com/@adrien-olichon-1257089",
       "pageUrl": "https://www.pexels.com/photo/majestic-view-of-table-mountain-from-the-highway-36597753/"
+    },
+    "GNJ": {
+      "id": 33299433,
+      "base": "https://images.pexels.com/photos/33299433/pexels-photo-33299433.jpeg",
+      "avgColor": "#6A6B66",
+      "alt": "Explore the stunning historic architecture of Baku's Old City under a clear blue sky.",
+      "photographer": "Tahir Xəlfəquliyev",
+      "photographerUrl": "https://www.pexels.com/@tahir",
+      "pageUrl": "https://www.pexels.com/photo/historic-architecture-of-baku-s-old-city-33299433/"
     }
   }
 }
