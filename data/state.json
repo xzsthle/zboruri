@@ -2,8 +2,8 @@
   "version": 2,
   "destinations": {
     "BER": {
-      "priceEur": 56.99,
-      "since": "2026-12-22T00:17:05.145Z",
+      "priceEur": 54.43,
+      "since": "2026-12-22T12:25:13.060Z",
       "alerted": false
     },
     "BLQ": {
@@ -39,6 +39,11 @@
     "CGN": {
       "priceEur": 56.94,
       "since": "2026-12-18T10:56:24.976Z",
+      "alerted": false
+    },
+    "DTM": {
+      "priceEur": 57.84,
+      "since": "2026-12-22T12:25:13.060Z",
       "alerted": false
     },
     "LCA": {
