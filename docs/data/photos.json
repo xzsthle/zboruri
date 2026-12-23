@@ -2664,6 +2664,24 @@
       "photographer": "Tahir Xəlfəquliyev",
       "photographerUrl": "https://www.pexels.com/@tahir",
       "pageUrl": "https://www.pexels.com/photo/historic-architecture-of-baku-s-old-city-33299433/"
+    },
+    "LAX": {
+      "id": 35291216,
+      "base": "https://images.pexels.com/photos/35291216/pexels-photo-35291216.jpeg",
+      "avgColor": "#343233",
+      "alt": "Vibrant long exposure of Downtown Los Angeles skyscrapers at night, showcasing the city skyline.",
+      "photographer": "Stephen Leonardi",
+      "photographerUrl": "https://www.pexels.com/@stephen-leonardi-587681991",
+      "pageUrl": "https://www.pexels.com/photo/stunning-night-cityscape-of-downtown-los-angeles-35291216/"
+    },
+    "NKC": {
+      "id": 33952950,
+      "base": "https://images.pexels.com/photos/33952950/pexels-photo-33952950.jpeg",
+      "avgColor": "#5E391C",
+      "alt": "Stunning aerial view of illuminated streets in Nouakchott, Mauritania during nighttime.",
+      "photographer": "laye Photographe",
+      "photographerUrl": "https://www.pexels.com/@laye-photographe-1913410511",
+      "pageUrl": "https://www.pexels.com/photo/aerial-night-view-of-nouakchott-mauritania-33952950/"
     }
   }
 }
