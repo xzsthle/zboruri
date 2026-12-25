@@ -2682,6 +2682,33 @@
       "photographer": "laye Photographe",
       "photographerUrl": "https://www.pexels.com/@laye-photographe-1913410511",
       "pageUrl": "https://www.pexels.com/photo/aerial-night-view-of-nouakchott-mauritania-33952950/"
+    },
+    "DIY": {
+      "id": 32343758,
+      "base": "https://images.pexels.com/photos/32343758/pexels-photo-32343758.jpeg",
+      "avgColor": "#7B7A68",
+      "alt": "Diyarbakir's skyline with Ulu Mosque and historic architecture under a clear sky.",
+      "photographer": "Şeyma Alkaş",
+      "photographerUrl": "https://www.pexels.com/@seyma-alkas-178198724",
+      "pageUrl": "https://www.pexels.com/photo/diyarbakir-cityscape-featuring-historic-ulu-mosque-32343758/"
+    },
+    "CMF": {
+      "id": 38833978,
+      "base": "https://images.pexels.com/photos/38833978/pexels-photo-38833978.jpeg",
+      "avgColor": "#757C86",
+      "alt": "Historic Chambery Cathedral bell tower among traditional buildings under a clear sky.",
+      "photographer": "Atypeek Dgn",
+      "photographerUrl": "https://www.pexels.com/@atypeek",
+      "pageUrl": "https://www.pexels.com/photo/chambery-cathedral-bell-tower-in-afternoon-light-38833978/"
+    },
+    "KTM": {
+      "id": 31520637,
+      "base": "https://images.pexels.com/photos/31520637/pexels-photo-31520637.jpeg",
+      "avgColor": "#7F7F7F",
+      "alt": "A stunning view of Kathmandu's unique architectural skyline during the day.",
+      "photographer": "Roman Saienko",
+      "photographerUrl": "https://www.pexels.com/@roman-saienko-1867764487",
+      "pageUrl": "https://www.pexels.com/photo/scenic-view-of-kathmandu-cityscape-31520637/"
     }
   }
 }
