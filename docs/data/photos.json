@@ -2709,6 +2709,24 @@
       "photographer": "Roman Saienko",
       "photographerUrl": "https://www.pexels.com/@roman-saienko-1867764487",
       "pageUrl": "https://www.pexels.com/photo/scenic-view-of-kathmandu-cityscape-31520637/"
+    },
+    "SXM": {
+      "id": 34700478,
+      "base": "https://images.pexels.com/photos/34700478/pexels-photo-34700478.jpeg",
+      "avgColor": "#928D87",
+      "alt": "A plane flies low over tourists at Maho Beach, Sint Maarten, near the airport.",
+      "photographer": "Jermaine Lewis",
+      "photographerUrl": "https://www.pexels.com/@jaytrick",
+      "pageUrl": "https://www.pexels.com/photo/low-flying-plane-landing-at-maho-beach-st-maarten-34700478/"
+    },
+    "UME": {
+      "id": 15421913,
+      "base": "https://images.pexels.com/photos/15421913/pexels-photo-15421913.jpeg",
+      "avgColor": "#87827C",
+      "alt": "Aerial view of a snowy city with a prominent church spire during winter.",
+      "photographer": "Efrem  Efre",
+      "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+      "pageUrl": "https://www.pexels.com/photo/city-at-foggy-winter-dawn-with-a-church-tower-in-the-foreground-15421913/"
     }
   }
 }
