@@ -2727,6 +2727,24 @@
       "photographer": "Efrem  Efre",
       "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
       "pageUrl": "https://www.pexels.com/photo/city-at-foggy-winter-dawn-with-a-church-tower-in-the-foreground-15421913/"
+    },
+    "TUN": {
+      "id": 29787870,
+      "base": "https://images.pexels.com/photos/29787870/pexels-photo-29787870.jpeg",
+      "avgColor": "#BABBB5",
+      "alt": "Urban rooftops with satellite dishes beneath a towering minaret in Tunis, Tunisia.",
+      "photographer": "Mahmoud Yahyaoui",
+      "photographerUrl": "https://www.pexels.com/@mahmoud-yahyaoui",
+      "pageUrl": "https://www.pexels.com/photo/rooftop-satellite-dishes-and-minaret-in-tunis-29787870/"
+    },
+    "YUL": {
+      "id": 2889701,
+      "base": "https://images.pexels.com/photos/2889701/pexels-photo-2889701.jpeg",
+      "avgColor": "#59737E",
+      "alt": "Scenic view of Montreal's skyline at twilight from Mount Royal showcasing city lights and architecture.",
+      "photographer": "Céline Chamiot-Poncet",
+      "photographerUrl": "https://www.pexels.com/@celine-chamiot-poncet-168535",
+      "pageUrl": "https://www.pexels.com/photo/aerial-view-of-buildings-2889701/"
     }
   }
 }
