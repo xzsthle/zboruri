@@ -2745,6 +2745,15 @@
       "photographer": "Céline Chamiot-Poncet",
       "photographerUrl": "https://www.pexels.com/@celine-chamiot-poncet-168535",
       "pageUrl": "https://www.pexels.com/photo/aerial-view-of-buildings-2889701/"
+    },
+    "TLS": {
+      "id": 30753285,
+      "base": "https://images.pexels.com/photos/30753285/pexels-photo-30753285.jpeg",
+      "avgColor": "#50524D",
+      "alt": "Charming view of historic buildings and a river in Toulouse, France.",
+      "photographer": "TBD Traveller",
+      "photographerUrl": "https://www.pexels.com/@tbd-traveller-2149583744",
+      "pageUrl": "https://www.pexels.com/photo/historic-toulouse-architecture-by-the-river-30753285/"
     }
   }
 }
