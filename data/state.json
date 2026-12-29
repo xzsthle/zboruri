@@ -66,6 +66,11 @@
       "since": "2026-11-26T01:42:54.597Z",
       "alerted": false
     },
+    "FCO": {
+      "priceEur": 56,
+      "since": "2026-12-29T13:18:35.918Z",
+      "alerted": false
+    },
     "SOF": {
       "priceEur": 29.84,
       "since": "2026-09-30T08:43:15.488Z",
@@ -94,6 +99,11 @@
     "WRO": {
       "priceEur": 28.84,
       "since": "2026-11-11T12:26:48.932Z",
+      "alerted": false
+    },
+    "IST": {
+      "priceEur": 48,
+      "since": "2026-12-29T13:18:35.918Z",
       "alerted": false
     },
     "BRU": {
