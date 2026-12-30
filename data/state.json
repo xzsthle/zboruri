@@ -1,9 +1,29 @@
 {
   "version": 2,
   "destinations": {
+    "ALC": {
+      "priceEur": 51.58,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
     "ATH": {
       "priceEur": 52,
       "since": "2026-12-29T23:19:22.770Z",
+      "alerted": false
+    },
+    "BCN": {
+      "priceEur": 55.3,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
+    "MLH": {
+      "priceEur": 58.75,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
+    "BER": {
+      "priceEur": 49.74,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "BLQ": {
@@ -27,8 +47,8 @@
       "alerted": false
     },
     "OTP": {
-      "priceEur": 46,
-      "since": "2026-10-01T11:23:26.909Z",
+      "priceEur": 44,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "BUD": {
@@ -37,13 +57,28 @@
       "alerted": false
     },
     "CGN": {
-      "priceEur": 54.98,
-      "since": "2026-12-23T11:59:16.888Z",
+      "priceEur": 48.62,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
+    "DTM": {
+      "priceEur": 52.7,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
+    "HHN": {
+      "priceEur": 52.7,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
+    "LCA": {
+      "priceEur": 51.58,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "FMM": {
-      "priceEur": 52.24,
-      "since": "2026-12-18T10:56:24.976Z",
+      "priceEur": 47.88,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "BGY": {
@@ -56,14 +91,9 @@
       "since": "2026-11-26T01:42:54.597Z",
       "alerted": false
     },
-    "NAP": {
-      "priceEur": 51.15,
-      "since": "2026-12-17T11:27:05.155Z",
-      "alerted": false
-    },
     "NUE": {
-      "priceEur": 52.24,
-      "since": "2026-12-18T10:56:24.976Z",
+      "priceEur": 47.88,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "PRG": {
@@ -81,14 +111,19 @@
       "since": "2026-09-30T08:43:15.488Z",
       "alerted": false
     },
+    "STR": {
+      "priceEur": 53.94,
+      "since": "2026-12-30T12:33:39.675Z",
+      "alerted": false
+    },
     "TRN": {
-      "priceEur": 37.3,
-      "since": "2026-10-30T11:11:11.077Z",
+      "priceEur": 36.02,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "VCE": {
-      "priceEur": 42.97,
-      "since": "2026-09-30T08:43:15.488Z",
+      "priceEur": 40.1,
+      "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
     "VRN": {
