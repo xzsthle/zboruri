@@ -2754,6 +2754,15 @@
       "photographer": "TBD Traveller",
       "photographerUrl": "https://www.pexels.com/@tbd-traveller-2149583744",
       "pageUrl": "https://www.pexels.com/photo/historic-toulouse-architecture-by-the-river-30753285/"
+    },
+    "PTY": {
+      "id": 5864401,
+      "base": "https://images.pexels.com/photos/5864401/pexels-photo-5864401.jpeg",
+      "avgColor": "#4A5D5B",
+      "alt": "View of Panama City's skyline through lush trees, featuring tall skyscrapers under a blue sky.",
+      "photographer": "Neron Photos",
+      "photographerUrl": "https://www.pexels.com/@neron-photos-3171798",
+      "pageUrl": "https://www.pexels.com/photo/skyscrapers-at-seashore-5864401/"
     }
   }
 }
