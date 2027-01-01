@@ -2763,6 +2763,15 @@
       "photographer": "Neron Photos",
       "photographerUrl": "https://www.pexels.com/@neron-photos-3171798",
       "pageUrl": "https://www.pexels.com/photo/skyscrapers-at-seashore-5864401/"
+    },
+    "FMO": {
+      "id": 29397374,
+      "base": "https://images.pexels.com/photos/29397374/pexels-photo-29397374.jpeg",
+      "avgColor": "#656565",
+      "alt": "Explore the stunning monochrome view of Münster Cathedral, showcasing its Gothic architecture.",
+      "photographer": "Wolfgang Weiser",
+      "photographerUrl": "https://www.pexels.com/@wolfgang-weiser-467045605",
+      "pageUrl": "https://www.pexels.com/photo/historic-munster-cathedral-in-monochrome-29397374/"
     }
   }
 }

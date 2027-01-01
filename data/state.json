@@ -2,8 +2,8 @@
   "version": 2,
   "destinations": {
     "ATH": {
-      "priceEur": 52,
-      "since": "2026-12-29T23:19:22.770Z",
+      "priceEur": 51,
+      "since": "2027-01-01T23:25:38.540Z",
       "alerted": false
     },
     "BLQ": {
@@ -66,6 +66,11 @@
       "since": "2026-12-30T12:33:39.675Z",
       "alerted": false
     },
+    "PRG": {
+      "priceEur": 45.9,
+      "since": "2026-11-26T01:42:54.597Z",
+      "alerted": false
+    },
     "FCO": {
       "priceEur": 56,
       "since": "2026-12-29T13:18:35.918Z",
@@ -99,11 +104,6 @@
     "WRO": {
       "priceEur": 28.84,
       "since": "2026-11-11T12:26:48.932Z",
-      "alerted": false
-    },
-    "PRG": {
-      "priceEur": 45.9,
-      "since": "2026-11-26T01:42:54.597Z",
       "alerted": false
     },
     "IST": {
